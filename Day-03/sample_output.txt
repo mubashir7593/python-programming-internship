@@ -1,0 +1,158 @@
+PS C:\Users\MUBASHIR IRSHAD\Desktop\Python-Programming-Internship\Day-03> python task_manager.py
+Warning: Backup file already exists.
+Warning: Invalid JSON detected. Starting with empty tasks.
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 1
+
+--- ADD NEW TASK ---
+Enter task title: Complete Python Day 3
+
+Select Priority:
+1. High
+2. Medium
+3. Low
+Enter choice (1-3): 1
+Success: Task added with ID 1!
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 1
+
+--- ADD NEW TASK ---
+Enter task title: Prepare internship report
+
+Select Priority:
+1. High
+3. Low
+Enter choice (1-3): 2
+Success: Task added with ID 2!
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 2
+
+--- TASK LIST ---
+ID: 1 | Title: Complete Python Day 3 | Priority: High | Status: Pending | Created: 2026-12-31
+ID: 2 | Title: Prepare internship report | Priority: Medium | Status: Pending | Created: 2026-12-31
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 5
+
+Tasks saved. Goodbye!
+PS C:\Users\MUBASHIR IRSHAD\Desktop\Python-Programming-Internship\Day-03> python task_manager.py
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 2
+
+--- TASK LIST ---
+ID: 1 | Title: Complete Python Day 3 | Priority: High | Status: Pending | Created: 2026-12-31
+ID: 2 | Title: Prepare internship report | Priority: Medium | Status: Pending | Created: 2026-12-31
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 3
+
+--- MARK TASK DONE ---
+Enter task ID: 1
+Success: Task 1 marked as done!
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 44
+Invalid choice! Please select 1-5.
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 4
+
+--- DELETE TASK ---
+Enter task ID: 2
+Success: Task 2 deleted!
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 2
+
+--- TASK LIST ---
+ID: 1 | Title: Complete Python Day 3 | Priority: High | Status: Done | Created: 2026-12-31
+
+========================================
+       PERSONAL TASK MANAGER
+========================================
+1. Add Task
+2. List Tasks
+3. Mark Task Done
+4. Delete Task
+5. Exit
+
+Enter your choice (1-5): 5
+
+Tasks saved. Goodbye!
+PS C:\Users\MUBASHIR IRSHAD\Desktop\Python-Programming-Internship\Day-03>   
